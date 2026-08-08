@@ -1,0 +1,7 @@
+discord-ptb
+google-chrome
+localsend-bin
+paru-debug
+visual-studio-code-bin
+yay
+yay-debug

@@ -1,0 +1,197 @@
+* {
+    font-family: JetBrainsMono Nerd Font;
+    font-size: 13px;
+    border: none;
+}
+
+window#waybar {
+    background: #1e1e2e;
+    color: #cdd6f4;
+}
+
+/* =========================================================
+   WORKSPACES
+   ========================================================= */
+
+#workspaces {
+    margin: 6px;
+}
+
+#workspaces button {
+    background: transparent;
+    color: #585b70;
+
+    padding: 0 12px;
+    margin: 0 3px;
+
+    border-radius: 8px;
+    border: none;
+}
+
+#workspaces button:not(.empty) {
+    background: #313244;
+    color: #cdd6f4;
+}
+
+#workspaces button.active {
+    background: #89b4fa;
+    color: #1e1e2e;
+}
+
+#workspaces button:hover {
+    background: #45475a;
+    color: #ffffff;
+}
+
+#workspaces button.urgent {
+    background: #f38ba8;
+    color: #1e1e2e;
+}
+
+/* =========================================================
+   WINDOW
+   ========================================================= */
+
+#window {
+    margin-left: 10px;
+    color: #cdd6f4;
+}
+
+/* =========================================================
+   CLOCK
+   ========================================================= */
+
+#clock {
+    color: #cdd6f4;
+}
+
+/* =========================================================
+   GROUP CONTAINERS
+   ========================================================= */
+
+#ctl,
+#sys,
+#bat {
+    background: #313244;
+    color: #cdd6f4;
+
+    border-radius: 8px;
+
+    margin: 5px 4px;
+    padding: 0;
+}
+
+#ctl > box,
+#sys > box,
+#bat > box {
+    background: #313244;
+    border-radius: 8px;
+}
+
+/* =========================================================
+   INDIVIDUAL MODULES
+   ========================================================= */
+
+#backlight,
+#pulseaudio,
+#network,
+#cpu,
+#memory,
+#temperature,
+#battery {
+background: #1e1e2e;
+color: #cdd6f4;
+
+border: none;
+border-radius: 6px;
+
+margin: 3px 2px;
+
+
+}
+
+/* =========================================================
+   CONTROLS
+   ========================================================= */
+
+#backlight {
+    padding: 0 8px;
+}
+
+#pulseaudio {
+    padding: 0 8px;
+}
+
+/* =========================================================
+   SYSTEM
+   ========================================================= */
+
+#network {
+    padding: 0 8px;
+}
+
+#cpu {
+    padding: 0 8px;
+}
+
+#memory {
+    padding: 0 8px;
+}
+
+#temperature {
+    padding: 0 8px;
+}
+
+/* =========================================================
+   BATTERY
+   ========================================================= */
+
+#battery {
+    padding: 0 10px;
+}
+
+/* =========================================================
+   HOVER EFFECTS
+   ========================================================= */
+
+#backlight:hover,
+#pulseaudio:hover,
+#network:hover,
+#cpu:hover,
+#memory:hover,
+#temperature:hover,
+#battery:hover {
+    background: #45475a;
+}
+
+/* =========================================================
+   TEMPERATURE
+   ========================================================= */
+
+#temperature {
+    color: #cdd6f4;
+}
+
+#temperature.warning {
+    color: #e5c07b;
+}
+
+#temperature.critical {
+    color: #e78284;
+}
+
+/* =========================================================
+   BATTERY STATES
+   ========================================================= */
+
+#battery {
+    color: #cdd6f4;
+}
+
+#battery.warning {
+    color: #e5c07b;
+}
+
+#battery.critical {
+    color: #e78284;
+}

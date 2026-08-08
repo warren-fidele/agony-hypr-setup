@@ -1,0 +1,104 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 36, 
+    "spacing": 0,
+    
+    "modules-left": [
+        "hyprland/workspaces",
+	"hyprland/window"
+    ],
+    "modules-center": [
+        "clock"
+    ],
+
+    "modules-right": [
+    	"group/ctl",
+    	"group/sys",
+    	"group/bat"
+    ],
+
+    "group/ctl": {
+    "orientation": "horizontal",
+    "modules": [
+        "backlight",
+        "pulseaudio"
+    ]
+},
+
+"group/sys": {
+    "orientation": "horizontal",
+    "modules": [
+        "network",
+        "cpu",
+        "memory",
+        "temperature"
+    ]
+},
+
+"group/bat": {
+    "orientation": "horizontal",
+    "modules": [
+        "battery"
+    ]
+},
+    "backlight": {
+    	"format": "BRT {}"
+    },
+
+    "hyprland/workspaces": {
+        "format": "{icon}",
+        "format-icons": {
+            "1": "1",
+            "2": "2",
+            "3": "3"
+        },
+	"persistent-workspaces": {
+            "*": 3 
+        }
+    },
+
+    "hyprland/window": {
+        "format": "{}",
+        "max-length": 50
+    },
+
+    "clock": {
+        "format": "{:%H:%M  %A %d}",
+        "tooltip-format": "{:%A, %B %d, %Y}"
+    },
+
+    "battery": {
+        "states": {
+            "warning": 40,
+            "critical": 25
+        },
+        "format": "BAT {capacity}%"
+    },
+
+    "memory": {
+        "format": "MEM {percentage}%"
+    },
+
+    "cpu": {
+        "format": "CPU {usage}%"
+    },
+
+    "network": {
+        "format-wifi": "NET {signalStrength}%",
+        "format-ethernet": "LAN",
+        "tooltip-format": "{essid}",
+        "format-linked": "{ifname} (No IP)",
+        "format-disconnected": "NET DC",
+        "format-alt": "{essid}"
+    },
+
+    "pulseaudio": {
+        "format": "VOL {volume}%",
+        "format-muted": "VOL MUTED"
+    },
+    "temperature": {
+    	"format": "TMP {}C"
+    }
+
+}

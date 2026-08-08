@@ -1,0 +1,39 @@
+# Global settings
+font=monospace 10
+background-color=#1e1e2e
+text-color=#cdd6f4
+border-color=#89b4fa
+border-size=2
+border-radius=8
+progress-color=source #313244
+
+# Layout and Position
+max-visible=5
+output=eDP-1
+anchor=top-right
+margin=20
+padding=15
+width=300
+height=110
+
+# Behavior
+default-timeout=5000
+ignore-timeout=0
+
+
+# Low urgency (e.g., music player track change)
+[urgency=low]
+border-color=#a6e3a1
+default-timeout=3000
+
+# High urgency (e.g., low battery warning)
+[urgency=high]
+border-color=#f38ba8
+text-color=#f38ba8
+default-timeout=0
+
+# Style notifications from a specific app
+[app-name=Spotify]
+border-color=#1ed760
+default-timeout=4000
+

@@ -1,0 +1,83 @@
+configuration {
+    modi: "drun";
+    show-icons: true;
+    drun-display-format: " {name}";
+    disable-history: true;
+
+    matching: "prefix";
+    drun-match-fields: "name";
+    sidebar-mode: true;
+
+}
+
+* {
+    font: "JetBrainsMono Nerd Font 12";
+
+    background: #0A0A0A;
+    foreground: #E5E5E5;
+    selected: #00E5FF;
+}
+
+window {
+    width: 600px;
+    border: 1px;
+    border-color: #222222;
+
+    background-color: @background;
+
+    padding: 20px;
+}
+
+mainbox {
+    children: [
+        inputbar,
+        listview
+    ];
+}
+
+inputbar {
+    background-color: #0A0A0A;
+
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+prompt {
+    text-color: @selected;
+}
+
+entry {
+    text-color: @foreground;
+}
+
+listview {
+    lines: 8;
+    spacing: 5px;
+}
+
+element {
+    padding: 8px;
+    background-color: transparent;
+}
+
+element-text {
+    text-color: @foreground;
+}
+
+element-icon {
+    size: 22px;
+}
+
+element selected {
+    background-color: #161616;
+}
+
+element selected element-text {
+    text-color: @selected;
+}
+
+//@theme "/usr/share/rofi/themes/blue.rasi"
+
+//@theme "/usr/share/rofi/themes/purple.rasi"
+
+@theme "/usr/share/rofi/themes/rounded-blue-dark.rasi"

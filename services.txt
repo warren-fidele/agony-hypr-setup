@@ -1,0 +1,9 @@
+getty@.service
+NetworkManager-dispatcher.service
+NetworkManager.service
+NetworkManager-wait-online.service
+power-profiles-daemon.service
+remote-fs.target
+systemd-timesyncd.service
+systemd-userdbd.socket
+ufw.service
